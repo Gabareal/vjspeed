@@ -101,7 +101,7 @@ function App() {
     }
   };
 
-  useEffect(()=>{runHandpose()},[]);
+  useEffect(()=>{runHandpose()},[runHandpose]);
   useEffect(()=>{
     if (pose) {
       console.log(`Pose detected: ${pose}`)
