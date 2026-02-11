@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/vjspeed/static/css/main.24afe999.chunk.css",
+    "main.js": "/vjspeed/static/js/main.d0231545.chunk.js",
+    "main.js.map": "/vjspeed/static/js/main.d0231545.chunk.js.map",
+    "runtime-main.js": "/vjspeed/static/js/runtime-main.2b6b4fc0.js",
+    "runtime-main.js.map": "/vjspeed/static/js/runtime-main.2b6b4fc0.js.map",
+    "static/js/2.5525067f.chunk.js": "/vjspeed/static/js/2.5525067f.chunk.js",
+    "static/js/2.5525067f.chunk.js.map": "/vjspeed/static/js/2.5525067f.chunk.js.map",
+    "index.html": "/vjspeed/index.html",
+    "precache-manifest.10c8813a78e306765f3e905071ed0b58.js": "/vjspeed/precache-manifest.10c8813a78e306765f3e905071ed0b58.js",
+    "service-worker.js": "/vjspeed/service-worker.js",
+    "static/css/main.24afe999.chunk.css.map": "/vjspeed/static/css/main.24afe999.chunk.css.map",
+    "static/js/2.5525067f.chunk.js.LICENSE.txt": "/vjspeed/static/js/2.5525067f.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.2b6b4fc0.js",
+    "static/js/2.5525067f.chunk.js",
+    "static/css/main.24afe999.chunk.css",
+    "static/js/main.d0231545.chunk.js"
+  ]
+}
